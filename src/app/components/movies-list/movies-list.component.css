@@ -1,0 +1,17 @@
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+  margin: auto; /* Не самая хорошая практика */
+}
+
+.toolbar-item {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.movies {
+  max-width: 500px;
+  margin: auto;
+}

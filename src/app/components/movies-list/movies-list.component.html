@@ -1,0 +1,19 @@
+<div class="toolbar">
+  <input class="toolbar-item" [formControl]="searchControl" placeholder="Поиск фильма..." />
+
+  <div class="toolbar-item" >
+    <input [formControl]="movieControl" placeholder="Новый фильм" />
+    <button (click)="addMovie()">Добавить</button>
+  </div>
+
+  <button class="toolbar-item"  (click)="setAllOnline()">Сделать всех онлайн</button>
+</div>
+
+<div class="movies">
+  <app-movie
+    *ngFor="let movie of movies$ | async"
+    [movie]="movie"
+    (toggleStatus)="updateMovie($event)"
+    (delete)="deleteMovie($event)"
+  ></app-movie>
+</div>
