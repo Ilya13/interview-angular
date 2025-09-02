@@ -1,17 +1,16 @@
-<div card-header>
-    {{ movie.name }}
-  </div>
+<app-card>
+  <div card-header>{{ movie.name }}</div>
 
-  <div card-body>
-    Онлайн:
-    <input
-      type="checkbox"
-      [checked]="movie.isOnline"
-      (change)="onToggleStatus()"
-    />
-  </div>
+    <div card-body>
+      Онлайн:
+      <input
+        type="checkbox"
+        [checked]="movie.isOnline"
+        (change)="onToggleStatus()"
+      />
+    </div>
 
-  <div card-actions>
-    <button (click)="onDelete()">Удалить</button>
-  </div>
-
+    <div card-actions>
+      <button (click)="onDelete()">Удалить</button>
+    </div>
+</app-card>

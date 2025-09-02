@@ -1,12 +1,12 @@
 <div class="toolbar">
-  <input formControl="searchControl" placeholder="Поиск фильма..." />
+  <input class="toolbar-item" [formControl]="searchControl" placeholder="Поиск фильма..." />
 
-  <div>
-    <input formControl="movieControl" placeholder="Новый фильм" />
+  <div class="toolbar-item" >
+    <input [formControl]="movieControl" placeholder="Новый фильм" />
     <button (click)="addMovie()">Добавить</button>
   </div>
 
-  <button (click)="setAllOnline()">Сделать всех онлайн</button>
+  <button class="toolbar-item"  (click)="setAllOnline()">Сделать всех онлайн</button>
 </div>
 
 <div class="movies">
